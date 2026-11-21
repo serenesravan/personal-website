@@ -43,7 +43,7 @@ README for regeneration steps and the workflow for adding another movement.
 
 ## Mobility
 
-Others links to the Back Mobility tracker at `/#mobility`.
+Projects links to the Back Mobility tracker at `/#mobility`.
 Legacy `/mobility/` links forward to the matching view in the main site.
 Check-ins are stored in each visitor's browser.
 
@@ -54,7 +54,7 @@ the app directly.
 
 ## Meditation
 
-Others links to Meditation at `/#meditation`. The original UI, artwork, styles, and
+Projects links to Meditation at `/#meditation`. The original UI, artwork, styles, and
 animations are served from `meditation/` in an isolated frame. Meditation days
 and streaks use browser-local storage (`meditation.practice-days.v1`); no cloud
 database or sign-in is required.
