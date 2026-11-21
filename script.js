@@ -66,6 +66,7 @@ const showPage = (pageName, updateUrl = true, sectionId = "") => {
 
   const wasHidden = targetPanel.hidden;
   document.body.classList.toggle("life-atlas-active", pageName === "life-atlas");
+  document.body.classList.toggle("meditation-active", pageName === "meditation");
 
   pagePanels.forEach((panel) => {
     const isActive = panel === targetPanel;
@@ -113,6 +114,11 @@ const showPage = (pageName, updateUrl = true, sectionId = "") => {
 
   if (pageName === "mobility") {
     loadMobility();
+  }
+
+  if (pageName === "meditation") {
+    const frame = document.querySelector("#meditation-frame");
+    if (!frame.hasAttribute("src")) frame.src = frame.dataset.src;
   }
 };
 

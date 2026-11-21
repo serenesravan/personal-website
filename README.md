@@ -51,3 +51,14 @@ The source lives in `tools/mobility/`. Run `npm ci`, `npm run check`, and
 `npm run build` from that directory after editing the tracker. Commit the
 regenerated `mobility/app.js` and its license file so GitHub Pages can serve
 the app directly.
+
+## Meditation
+
+Others links to Meditation at `/#meditation`. The original UI, artwork, styles, and
+animations are served from `meditation/` in an isolated frame. Meditation days
+and streaks use browser-local storage (`meditation.practice-days.v1`); no cloud
+database or sign-in is required.
+
+The source lives in `tools/meditation/`. Run `npm ci`, `npm run check`,
+`npm test`, and `npm run build` there after editing. Commit the regenerated
+`meditation/app.js` and its license file for GitHub Pages.

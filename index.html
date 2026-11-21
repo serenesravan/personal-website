@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="styles.css?v=20260725-education-years-blue">
+    <link rel="stylesheet" href="styles.css?v=20261121-meditation">
     <link rel="stylesheet" href="mobility/styles.css?v=20261112-activity-calendar">
     <script type="application/ld+json">
       {
@@ -80,12 +80,13 @@
           </div>
         </div>
         <div class="nav-group">
-          <a class="nav-link" href="#others" data-page="others" data-nav-pages="others crossfit mobility thoughts life-atlas">Others</a>
+          <a class="nav-link" href="#others" data-page="others" data-nav-pages="others crossfit mobility thoughts life-atlas meditation">Others</a>
           <div class="subnav" aria-label="Other sections">
             <a class="subnav-link" href="#crossfit" data-page="crossfit">Crossfit</a>
             <a class="subnav-link" href="#mobility" data-page="mobility">Mobility</a>
             <a class="subnav-link" href="#thoughts" data-page="thoughts">Thoughts</a>
             <a class="subnav-link" href="#life-atlas" data-page="life-atlas">Life Atlas</a>
+            <a class="subnav-link" href="#meditation" data-page="meditation">Meditation</a>
           </div>
         </div>
       </nav>
@@ -194,6 +195,11 @@
               <a class="article-link" href="#life-atlas" data-page="life-atlas">Life Atlas</a>
             </h3>
           </article>
+          <article class="article-entry">
+            <h3>
+              <a class="article-link" href="#meditation" data-page="meditation">Meditation</a>
+            </h3>
+          </article>
         </div>
       </section>
 
@@ -201,6 +207,10 @@
         <div id="mobility-root">
           <p role="status">Loading mobility tracker…</p>
         </div>
+      </section>
+
+      <section class="section meditation-section" id="meditation" data-page-panel="meditation" aria-label="Meditation" tabindex="-1" hidden>
+        <iframe id="meditation-frame" title="Meditation" data-src="meditation/" loading="lazy"></iframe>
       </section>
 
       <section class="section life-atlas-section" id="life-atlas" data-page-panel="life-atlas" tabindex="-1" hidden>
@@ -324,6 +334,6 @@
       </footer>
     </main>
 
-    <script src="script.js?v=20261112-activity-calendar"></script>
+    <script src="script.js?v=20261121-meditation"></script>
   </body>
 </html>
