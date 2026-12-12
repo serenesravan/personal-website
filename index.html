@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="styles.css?v=20261121-meditation">
+    <link rel="stylesheet" href="styles.css?v=20261212-tin-bot">
     <link rel="stylesheet" href="mobility/styles.css?v=20261112-activity-calendar">
     <script type="application/ld+json">
       {
@@ -74,13 +74,14 @@
         <a class="nav-link" href="#education" data-page="education">Education</a>
         <a class="nav-link" href="#work" data-page="work">Work</a>
         <div class="nav-group">
-          <a class="nav-link" href="#others" data-page="others" data-nav-pages="others crossfit mobility thoughts life-atlas meditation">Projects</a>
+          <a class="nav-link" href="#others" data-page="others" data-nav-pages="others crossfit mobility thoughts life-atlas meditation tin-bot">Projects</a>
           <div class="subnav" aria-label="Project sections">
             <a class="subnav-link" href="#crossfit" data-page="crossfit">Crossfit</a>
             <a class="subnav-link" href="#mobility" data-page="mobility">Mobility</a>
             <a class="subnav-link" href="#thoughts" data-page="thoughts">Thoughts</a>
             <a class="subnav-link" href="#life-atlas" data-page="life-atlas">Life Atlas</a>
             <a class="subnav-link" href="#meditation" data-page="meditation">Meditation</a>
+            <a class="subnav-link" href="#tin-bot" data-page="tin-bot">tin bot</a>
           </div>
         </div>
         <div class="nav-group">
@@ -200,6 +201,11 @@
               <a class="article-link" href="#meditation" data-page="meditation">Meditation</a>
             </h3>
           </article>
+          <article class="article-entry">
+            <h3>
+              <a class="article-link" href="#tin-bot" data-page="tin-bot">tin bot</a>
+            </h3>
+          </article>
         </div>
       </section>
 
@@ -209,8 +215,12 @@
         </div>
       </section>
 
-      <section class="section meditation-section" id="meditation" data-page-panel="meditation" aria-label="Meditation" tabindex="-1" hidden>
-        <iframe id="meditation-frame" title="Meditation" data-src="meditation/" loading="lazy"></iframe>
+      <section class="section framed-project-section" id="meditation" data-page-panel="meditation" aria-label="Meditation" tabindex="-1" hidden>
+        <iframe class="project-frame" title="Meditation" data-src="meditation/" loading="lazy"></iframe>
+      </section>
+
+      <section class="section framed-project-section" id="tin-bot" data-page-panel="tin-bot" aria-label="tin bot" tabindex="-1" hidden>
+        <iframe class="project-frame" title="tin bot" data-src="tin-bot/" loading="lazy"></iframe>
       </section>
 
       <section class="section life-atlas-section" id="life-atlas" data-page-panel="life-atlas" tabindex="-1" hidden>
@@ -334,6 +344,6 @@
       </footer>
     </main>
 
-    <script src="script.js?v=20261121-meditation"></script>
+    <script src="script.js?v=20261212-tin-bot"></script>
   </body>
 </html>

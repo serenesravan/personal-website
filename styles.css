@@ -150,22 +150,22 @@ a {
   color: var(--muted);
 }
 
-.meditation-active .page-content {
+.framed-project-active .page-content {
   padding: 0;
 }
 
-.meditation-active .site-footer {
+.framed-project-active .site-footer {
   display: none;
 }
 
-.meditation-active .meditation-section {
+.framed-project-active .framed-project-section {
   max-width: none;
   height: 100vh;
   height: 100dvh;
   padding: 0;
 }
 
-.meditation-section iframe {
+.project-frame {
   display: block;
   width: 100%;
   height: 100vh;

@@ -65,8 +65,9 @@ const showPage = (pageName, updateUrl = true, sectionId = "") => {
   }
 
   const wasHidden = targetPanel.hidden;
+  const frame = targetPanel.querySelector(".project-frame");
   document.body.classList.toggle("life-atlas-active", pageName === "life-atlas");
-  document.body.classList.toggle("meditation-active", pageName === "meditation");
+  document.body.classList.toggle("framed-project-active", Boolean(frame));
 
   pagePanels.forEach((panel) => {
     const isActive = panel === targetPanel;
@@ -116,9 +117,8 @@ const showPage = (pageName, updateUrl = true, sectionId = "") => {
     loadMobility();
   }
 
-  if (pageName === "meditation") {
-    const frame = document.querySelector("#meditation-frame");
-    if (!frame.hasAttribute("src")) frame.src = frame.dataset.src;
+  if (frame && !frame.hasAttribute("src")) {
+    frame.src = frame.dataset.src;
   }
 };
 
