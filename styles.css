@@ -244,123 +244,6 @@ article {
   padding-top: 14px;
 }
 
-.crossfit-section {
-  max-width: 1200px;
-}
-
-.crossfit-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(340px, 380px);
-  align-items: stretch;
-  gap: 48px;
-}
-
-.crossfit-data {
-  min-width: 0;
-}
-
-.workout-animation {
-  align-self: center;
-  justify-self: center;
-  width: 100%;
-  margin: 0;
-}
-
-.workout-animation img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
-}
-
-.crossfit-controls {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(140px, 0.45fr);
-  gap: 14px;
-  margin-bottom: 20px;
-}
-
-.crossfit-controls > div {
-  display: grid;
-  gap: 8px;
-}
-
-.crossfit-controls label,
-.stat-label {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.crossfit-controls select {
-  width: 100%;
-  min-height: 44px;
-  padding: 8px 10px;
-  color: var(--text);
-  background: var(--background);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  font: inherit;
-}
-
-.crossfit-summary {
-  margin-bottom: 20px;
-}
-
-.stat-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 12px;
-  border-top: 1px solid var(--border);
-  padding-top: 14px;
-}
-
-.stat-row > div {
-  display: grid;
-  gap: 2px;
-}
-
-.stat-row strong {
-  font-size: 20px;
-  line-height: 1.25;
-}
-
-.chart-shell {
-  width: 100%;
-  overflow-x: auto;
-  border-top: 1px solid var(--border);
-  padding-top: 16px;
-}
-
-#crossfit-chart {
-  display: block;
-  width: 100%;
-  min-width: 520px;
-  height: auto;
-}
-
-.chart-axis,
-.chart-grid {
-  stroke: var(--border);
-  stroke-width: 1;
-}
-
-.chart-line {
-  fill: none;
-  stroke: var(--text);
-  stroke-width: 2.5;
-}
-
-.chart-point {
-  fill: var(--background);
-  stroke: var(--text);
-  stroke-width: 2;
-}
-
-.chart-label {
-  fill: var(--muted);
-  font-size: 12px;
-}
-
 .thoughts-summary {
   margin-bottom: 12px;
 }
@@ -495,38 +378,6 @@ article {
   display: block;
   width: 32px;
   height: 32px;
-}
-
-@media (max-width: 980px) {
-  .crossfit-layout {
-    display: block;
-  }
-
-  .workout-animation {
-    display: none;
-  }
-
-  body.mobile-crossfit-intro-active {
-    overflow: hidden;
-  }
-
-  .workout-animation.mobile-intro-active {
-    position: fixed;
-    z-index: 20;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    width: 100vw;
-    height: 100vh;
-    height: 100dvh;
-    margin: 0;
-    background: var(--background);
-  }
-
-  .workout-animation.mobile-intro-active img {
-    width: min(88vw, 380px);
-    height: auto;
-  }
 }
 
 @media (max-width: 760px) {
@@ -671,10 +522,6 @@ article {
     height: auto;
   }
 
-  .stat-row {
-    grid-template-columns: 1fr;
-  }
-
   .thought-entry {
     grid-template-columns: 1fr;
     gap: 4px;
@@ -688,14 +535,6 @@ article {
 
   .thought-text {
     font-size: 17px;
-  }
-
-  .crossfit-controls {
-    grid-template-columns: 1fr;
-  }
-
-  #crossfit-chart {
-    min-width: 460px;
   }
 
   h1 {
