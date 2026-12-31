@@ -461,6 +461,38 @@ article {
     display: grid;
   }
 
+  /* Keep the tray's transparent area out of the game's touch controls. */
+  body:has(#house-run.active-page) .sidebar {
+    inset: 13px auto auto 50%;
+    transform: translateX(-50%);
+    justify-items: center;
+    pointer-events: none;
+  }
+
+  body:has(#house-run.active-page) .menu-toggle {
+    pointer-events: auto;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #08101dba;
+    border-color: #fff3;
+    box-shadow: none;
+  }
+
+  body:has(#house-run.active-page) .menu-icon {
+    width: 26px;
+    height: 26px;
+    filter: brightness(0) invert(1);
+  }
+
+  body:has(#house-run.active-page) .site-nav {
+    pointer-events: auto;
+    order: 1;
+    margin: 8px 0 0;
+    max-height: calc(100dvh - 78px);
+    overflow-y: auto;
+  }
+
   .nav-link {
     display: block;
     min-height: 48px;
